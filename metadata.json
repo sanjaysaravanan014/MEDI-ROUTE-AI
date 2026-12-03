@@ -1,0 +1,6 @@
+{
+  "name": "MediRoute AI",
+  "description": "Smart Hospital Discovery, Capacity Monitoring & Emergency Resource Allocation Platform",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
